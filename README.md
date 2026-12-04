@@ -2,7 +2,7 @@
 
 | **Name:** | CHARU SURUTHIKA **Reg. No.:** |26019604 |
 |---|---|---|---|
-| **Date: |4/11/2026 |  / Section:** | |
+| **Date: |4/11/2026 |  Section:** |  260DJ084|
 
 ---
 
@@ -47,8 +47,8 @@ To control the status of the given lamp by using two-way switches.
 
 
 ### Circuit diagram
-<img width="1536" height="860" alt="image" src="https://github.com/user-attachments/assets/5f5f532e-ffab-402d-b023-8062276ad2f8" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c51bcbab-5fca-4e45-b116-b13edf0a3db6" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/5f5f532e-ffab-402d-b023-8062276ad2f8" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/c51bcbab-5fca-4e45-b116-b13edf0a3db6" />
 
 
 
@@ -56,7 +56,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Tabulation 1: Truth table – direct connection
 
-<img width="1031" height="835" alt="image" src="https://github.com/user-attachments/assets/615c861f-600f-4490-bcde-ee933daf3786" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/615c861f-600f-4490-bcde-ee933daf3786" />
 
 
 
@@ -64,14 +64,14 @@ To control the status of the given lamp by using two-way switches.
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
-<img width="1536" height="874" alt="image" src="https://github.com/user-attachments/assets/6e4e9db6-5f0b-4993-a0fb-643eb4690a3a" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/6e4e9db6-5f0b-4993-a0fb-643eb4690a3a" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ad32f470-b992-453e-a595-6760f4ea29f5" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/ad32f470-b992-453e-a595-6760f4ea29f5" />
 
 
 
 ### Tabulation 2: Truth table – cross connection
-<img width="1040" height="738" alt="image" src="https://github.com/user-attachments/assets/292a768a-148a-4664-acfd-ce720b033e1d" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/292a768a-148a-4664-acfd-ce720b033e1d" />
 
 
 ## SIMULATION USING PROTEUS
@@ -80,7 +80,7 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/01c5efb7-ce02-4737-b73d-fd13da35569c" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/01c5efb7-ce02-4737-b73d-fd13da35569c" />
 
 
 **Figure 3:** Proteus simulation – direct connection
