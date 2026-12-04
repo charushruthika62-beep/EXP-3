@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | CHARU SURUTHIKA **Reg. No.:** |26019604 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date: |4/11/2026 |  / Section:** | |
 
 ---
 
@@ -47,39 +47,30 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ Insert the direct connection circuit diagram here ]*
+<img width="1202" height="716" alt="image" src="https://github.com/user-attachments/assets/87995780-e2f0-48b9-87cb-419e21962d0b" />
+<img width="1217" height="757" alt="image" src="https://github.com/user-attachments/assets/e3bad139-9b9d-43a6-b44b-c8206e486cd7" />
+
 
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="1600" height="961" alt="image" src="https://github.com/user-attachments/assets/a526130f-7c27-469b-b2e8-fc1350dfa449" />
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
+<img width="1197" height="697" alt="image" src="https://github.com/user-attachments/assets/e0c65824-c39e-4089-b47c-14572f7176d2" />
+<img width="1171" height="712" alt="image" src="https://github.com/user-attachments/assets/8c58b3b4-b3e4-421e-a4fc-da5a61f5d248" />
 
-*[ Insert the cross connection circuit diagram here ]*
 
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
+![Uploading image.png…]()
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
-
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## SIMULATION USING PROTEUS
 
